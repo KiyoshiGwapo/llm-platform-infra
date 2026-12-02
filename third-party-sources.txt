@@ -1,0 +1,13 @@
+THIRD-PARTY SOURCES
+
+Piece                 Source                                                    Owner
+--------------------  --------------------------------------------------------  --------------------------------------------------
+codebase-memory-mcp   GitHub repo DeusData/codebase-memory-mcp                  An individual developer (DeusData), not a company
+impeccable plugin     GitHub repo pbakaus/impeccable                            An individual (pbakaus)
+emilkowalski/skills   GitHub repo emilkowalski/skills, installed through the    An individual (Emil Kowalski)
+                      skills CLI
+skills CLI            npm package skills, not GitHub                            Whoever publishes it on npm
+chrome-devtools-mcp   npm package, not GitHub. I believe it's from the Chrome   Unverified
+                      DevTools team at Google, but I haven't verified that.
+Claude CLI            claude.ai                                                 Anthropic
+Figma MCP             mcp.figma.com                                             Figma
